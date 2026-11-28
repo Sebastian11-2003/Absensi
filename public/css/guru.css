@@ -1,4 +1,3 @@
-
 .page-heading {
     display: flex;
     justify-content: space-between;
@@ -91,8 +90,8 @@
 }
 
 .table-responsive th {
-    background: #f8faff;
-    color: #69798e;
+    background: #faf6f2;
+    color: #75665b;
     font-size: 11px;
     text-align: left;
     padding: 15px;
@@ -103,7 +102,7 @@
     padding: 15px;
     border-top: 1px solid var(--border);
     font-size: 12px;
-    color: #526176;
+    color: #5e5047;
 }
 
 .table-responsive td strong {
@@ -155,8 +154,8 @@
 }
 
 .btn-edit {
-    background: #eaf3ff;
-    color: #2878d8;
+    background: #f4ebe3;
+    color: #7a4a2e;
 }
 
 .btn-status {
@@ -175,7 +174,7 @@
     display: none;
     position: fixed;
     inset: 0;
-    background: rgba(20, 35, 55, .5);
+    background: rgba(42, 28, 20, .5);
     z-index: 200;
     align-items: center;
     justify-content: center;
@@ -194,7 +193,7 @@
     padding: 25px;
     max-height: 90vh;
     overflow-y: auto;
-    box-shadow: 0 15px 45px rgba(0,0,0,.15);
+    box-shadow: 0 15px 45px rgba(60,38,22,.15);
 }
 
 .modal-heading {
@@ -250,8 +249,8 @@
 }
 
 .modal-info {
-    background: #edf5ff;
-    color: #2878d8;
+    background: #f4ebe3;
+    color: #7a4a2e;
     padding: 12px;
     border-radius: 7px;
     font-size: 11px;
@@ -265,8 +264,8 @@
 }
 
 .btn-cancel {
-    background: #edf0f5;
-    color: #566477;
+    background: #f1eae3;
+    color: #5e5047;
     border: none;
     border-radius: 7px;
     padding: 12px 16px;
@@ -326,7 +325,7 @@
 }
 
 .text-link {
-    color: #2878d8;
+    color: #7a4a2e;
     font-size: 12px;
     font-weight: bold;
     text-decoration: none;
@@ -344,7 +343,7 @@
 
 .schedule-card {
     background: white;
-    border: 1px solid #e9edf3;
+    border: 1px solid #ece4dc;
     border-radius: 11px;
     padding: 19px 22px;
     display: flex;
@@ -361,12 +360,12 @@
 
 .schedule-time strong {
     font-size: 13px;
-    color: #2878d8;
+    color: #7a4a2e;
 }
 
 .schedule-time span {
     font-size: 10px;
-    color: #8996a8;
+    color: #8a7a6e;
 }
 
 .schedule-info {
@@ -379,15 +378,15 @@
 }
 
 .schedule-info p {
-    color: #8996a8;
+    color: #8a7a6e;
     font-size: 11px;
 }
 
 .schedule-badge,
 .day-badge {
     display: inline-block;
-    background: #eaf3ff;
-    color: #2878d8;
+    background: #f4ebe3;
+    color: #7a4a2e;
     padding: 7px 11px;
     border-radius: 6px;
     font-size: 10px;
@@ -396,7 +395,7 @@
 
 .empty-state {
     background: white;
-    border: 1px solid #e9edf3;
+    border: 1px solid #ece4dc;
     border-radius: 11px;
     padding: 45px 20px;
     text-align: center;
@@ -404,7 +403,7 @@
 
 .empty-icon {
     font-size: 35px;
-    color: #8996a8;
+    color: #8a7a6e;
     margin-bottom: 12px;
 }
 
@@ -414,7 +413,7 @@
 }
 
 .empty-state p {
-    color: #8996a8;
+    color: #8a7a6e;
     font-size: 12px;
 }
 
@@ -433,7 +432,7 @@
     align-items: center;
     gap: 13px;
     background: white;
-    border: 1px solid #e9edf3;
+    border: 1px solid #ece4dc;
     border-radius: 10px;
     padding: 18px;
 }
@@ -454,7 +453,7 @@
 }
 
 .attendance-dot.sakit {
-    background: #478bd8;
+    background: #a8764f;
 }
 
 .attendance-dot.alpa {
@@ -469,7 +468,7 @@
 
 .attendance-item span:last-child {
     font-size: 11px;
-    color: #8996a8;
+    color: #8a7a6e;
 }
 
 /* =====================================
@@ -477,7 +476,7 @@
 ===================================== */
 
 .page-intro {
-    background: linear-gradient(115deg, #2878d8, #5198e9);
+    background: linear-gradient(115deg, #7a4a2e, #a8764f);
     padding: 27px 30px;
     border-radius: 12px;
     color: white;
@@ -510,7 +509,7 @@
 
 .overview-card {
     background: white;
-    border: 1px solid #e9edf3;
+    border: 1px solid #ece4dc;
     border-radius: 11px;
     padding: 22px;
 }
@@ -518,14 +517,14 @@
 .overview-card span {
     display: block;
     font-size: 11px;
-    color: #8996a8;
+    color: #8a7a6e;
     margin-bottom: 12px;
 }
 
 .overview-card strong {
     display: block;
     font-size: 28px;
-    color: #26364a;
+    color: #2a211b;
     margin-bottom: 7px;
 }
 
@@ -535,7 +534,7 @@
 
 .overview-card p {
     font-size: 11px;
-    color: #8996a8;
+    color: #8a7a6e;
 }
 
 /* =====================================
@@ -544,7 +543,7 @@
 
 .table-container {
     background: white;
-    border: 1px solid #e9edf3;
+    border: 1px solid #ece4dc;
     border-radius: 11px;
     overflow-x: auto;
 }
@@ -558,8 +557,8 @@
 .guru-table th {
     padding: 16px 18px;
     text-align: left;
-    background: #f8faff;
-    color: #8996a8;
+    background: #faf6f2;
+    color: #8a7a6e;
     font-size: 10px;
     text-transform: uppercase;
     letter-spacing: .5px;
@@ -568,17 +567,17 @@
 
 .guru-table td {
     padding: 17px 18px;
-    border-top: 1px solid #edf0f5;
+    border-top: 1px solid #f1eae3;
     font-size: 12px;
-    color: #526176;
+    color: #5e5047;
 }
 
 .guru-table tbody tr:hover {
-    background: #fafcff;
+    background: #fbf7f3;
 }
 
 .guru-table td strong {
-    color: #26364a;
+    color: #2a211b;
 }
 
 .time-cell {
@@ -590,8 +589,8 @@
     display: inline-block;
     padding: 6px 10px;
     border-radius: 6px;
-    background: #f0edff;
-    color: #8261d8;
+    background: #f8eee2;
+    color: #a0693a;
     font-size: 10px;
     font-weight: bold;
 }
@@ -599,7 +598,7 @@
 .empty-table {
     text-align: center;
     padding: 35px !important;
-    color: #8996a8 !important;
+    color: #8a7a6e !important;
 }
 
 /* =====================================
@@ -649,7 +648,7 @@
     display: flex;
     gap: 45px;
     background: white;
-    border: 1px solid #e9edf3;
+    border: 1px solid #ece4dc;
     border-radius: 11px;
     padding: 19px 23px;
 }
@@ -662,7 +661,7 @@
 
 .attendance-date-card span {
     font-size: 10px;
-    color: #8996a8;
+    color: #8a7a6e;
     font-weight: bold;
     letter-spacing: .6px;
 }
@@ -679,7 +678,7 @@
 
 .attendance-schedule-card {
     background: white;
-    border: 1px solid #e9edf3;
+    border: 1px solid #ece4dc;
     border-radius: 11px;
     padding: 20px;
     display: flex;
@@ -695,8 +694,8 @@
     justify-content: center;
     align-items: center;
     border-radius: 10px;
-    background: #eaf3ff;
-    color: #2878d8;
+    background: #f4ebe3;
+    color: #7a4a2e;
     font-size: 22px;
 }
 
@@ -712,7 +711,7 @@
 
 .attendance-schedule-info p {
     font-size: 11px;
-    color: #8996a8;
+    color: #8a7a6e;
 }
 
 .attendance-schedule-meta {
@@ -723,7 +722,7 @@
 }
 
 .attendance-schedule-meta span {
-    color: #64748b;
+    color: #75665b;
     font-size: 11px;
 }
 
@@ -749,8 +748,8 @@
 }
 
 .attendance-status-badge.completed {
-    background: #eaf3ff;
-    color: #2878d8;
+    background: #f4ebe3;
+    color: #7a4a2e;
 }
 
 .attendance-status-badge.waiting {
@@ -761,7 +760,7 @@
 .btn-attendance {
     display: inline-block;
     border: none;
-    background: #2878d8;
+    background: #7a4a2e;
     color: white;
     padding: 10px 15px;
     border-radius: 7px;
@@ -772,12 +771,12 @@
 }
 
 .btn-attendance:hover {
-    background: #1765bd;
+    background: #5f3a23;
 }
 
 .btn-attendance.disabled {
-    background: #e9edf3;
-    color: #8996a8;
+    background: #ece4dc;
+    color: #8a7a6e;
     cursor: not-allowed;
 }
 
@@ -802,7 +801,7 @@
 .back-link {
     display: inline-block;
     margin-bottom: 20px;
-    color: #2878d8;
+    color: #7a4a2e;
     text-decoration: none;
     font-size: 12px;
     font-weight: bold;
@@ -831,8 +830,8 @@
 }
 
 .attendance-instruction {
-    background: #eaf3ff;
-    border: 1px solid #d7e8fc;
+    background: #f4ebe3;
+    border: 1px solid #e8d6c5;
     border-radius: 9px;
     padding: 15px 18px;
     margin-bottom: 20px;
@@ -840,19 +839,19 @@
 
 .attendance-instruction strong {
     font-size: 12px;
-    color: #2878d8;
+    color: #7a4a2e;
 }
 
 .attendance-instruction p {
     font-size: 11px;
-    color: #526176;
+    color: #5e5047;
     margin-top: 7px;
     line-height: 1.6;
 }
 
 .attendance-table-card {
     background: white;
-    border: 1px solid #e9edf3;
+    border: 1px solid #ece4dc;
     border-radius: 11px;
     overflow: hidden;
 }
@@ -872,12 +871,12 @@
 
 .attendance-table-heading p {
     font-size: 11px;
-    color: #8996a8;
+    color: #8a7a6e;
 }
 
 .student-total {
-    background: #eaf3ff;
-    color: #2878d8;
+    background: #f4ebe3;
+    color: #7a4a2e;
     border-radius: 6px;
     padding: 8px 11px;
     font-size: 10px;
@@ -913,9 +912,9 @@
 .attendance-choice span {
     display: inline-block;
     padding: 7px 9px;
-    border: 1px solid #e9edf3;
+    border: 1px solid #ece4dc;
     border-radius: 6px;
-    color: #64748b;
+    color: #75665b;
     background: white;
     font-size: 10px;
     font-weight: bold;
@@ -935,9 +934,9 @@
 }
 
 .attendance-choice.sakit input:checked + span {
-    background: #eaf3ff;
-    border-color: #478bd8;
-    color: #2878d8;
+    background: #f4ebe3;
+    border-color: #a8764f;
+    color: #7a4a2e;
 }
 
 .attendance-choice.alpa input:checked + span {
@@ -953,7 +952,7 @@
 
 .attendance-note {
     width: 145px;
-    border: 1px solid #e3e8ef;
+    border: 1px solid #e3d9cf;
     border-radius: 6px;
     padding: 8px;
     font-family: Arial, sans-serif;
@@ -962,15 +961,15 @@
 }
 
 .attendance-note:focus {
-    border-color: #2878d8;
+    border-color: #7a4a2e;
 }
 
 .attendance-note:disabled {
-    background: #f5f7fb;
+    background: #f8f5f2;
 }
 
 .attendance-form-footer {
-    border-top: 1px solid #e9edf3;
+    border-top: 1px solid #ece4dc;
     padding: 18px 21px;
     display: flex;
     justify-content: space-between;
@@ -980,12 +979,12 @@
 
 .attendance-form-footer > span {
     font-size: 11px;
-    color: #8996a8;
+    color: #8a7a6e;
     line-height: 1.5;
 }
 
 .btn-save-attendance {
-    background: #2878d8;
+    background: #7a4a2e;
     border: none;
     color: white;
     border-radius: 7px;
@@ -997,11 +996,11 @@
 }
 
 .btn-save-attendance:hover {
-    background: #1765bd;
+    background: #5f3a23;
 }
 
 .btn-save-attendance:disabled {
-    background: #8996a8;
+    background: #a8978a;
     cursor: not-allowed;
 }
 
@@ -1067,14 +1066,14 @@
 .guru-history-heading h2,
 .guru-history-detail-heading h2 {
     margin: 0 0 7px;
-    color: #26364a;
+    color: #2a211b;
     font-size: 22px;
 }
 
 .guru-history-heading p,
 .guru-history-detail-heading p {
     margin: 0;
-    color: #8996a8;
+    color: #8a7a6e;
     font-size: 13px;
 }
 
@@ -1083,7 +1082,7 @@
     display: inline-flex;
     align-items: center;
     gap: 9px;
-    color: #2878d8;
+    color: #7a4a2e;
     text-decoration: none;
     font-size: 13px;
     font-weight: 600;
@@ -1091,13 +1090,13 @@
 
 .guru-history-back {
     padding: 11px 16px;
-    background: #eef5ff;
+    background: #f4ebe3;
     border-radius: 8px;
 }
 
 .guru-history-back:hover,
 .guru-history-back-link:hover {
-    color: #1765bd;
+    color: #5f3a23;
 }
 
 .guru-history-summary {
@@ -1107,7 +1106,7 @@
     padding: 22px;
     margin-bottom: 24px;
     background: #fff;
-    border: 1px solid #e9edf3;
+    border: 1px solid #ece4dc;
     border-radius: 12px;
 }
 
@@ -1118,8 +1117,8 @@
     width: 52px;
     height: 52px;
     flex-shrink: 0;
-    color: #2878d8;
-    background: #eef5ff;
+    color: #7a4a2e;
+    background: #f4ebe3;
     border-radius: 12px;
     font-size: 21px;
 }
@@ -1127,38 +1126,38 @@
 .guru-history-summary span,
 .guru-history-summary small {
     display: block;
-    color: #8996a8;
+    color: #8a7a6e;
     font-size: 12px;
 }
 
 .guru-history-summary strong {
     display: block;
     margin: 3px 0;
-    color: #26364a;
+    color: #2a211b;
     font-size: 23px;
 }
 
 .guru-history-container {
     overflow: hidden;
     background: #fff;
-    border: 1px solid #e9edf3;
+    border: 1px solid #ece4dc;
     border-radius: 12px;
 }
 
 .guru-history-container-header {
     padding: 20px 22px;
-    border-bottom: 1px solid #e9edf3;
+    border-bottom: 1px solid #ece4dc;
 }
 
 .guru-history-container-header h3 {
     margin: 0 0 5px;
-    color: #26364a;
+    color: #2a211b;
     font-size: 16px;
 }
 
 .guru-history-container-header p {
     margin: 0;
-    color: #8996a8;
+    color: #8a7a6e;
     font-size: 12px;
 }
 
@@ -1170,7 +1169,7 @@
     justify-content: space-between;
     gap: 20px;
     padding: 20px 0;
-    border-bottom: 1px solid #edf0f5;
+    border-bottom: 1px solid #f1eae3;
 }
 
 .guru-history-card:last-child {
@@ -1190,21 +1189,21 @@
     width: 44px;
     height: 44px;
     flex-shrink: 0;
-    color: #2878d8;
-    background: #eef5ff;
+    color: #7a4a2e;
+    background: #f4ebe3;
     border-radius: 10px;
     font-size: 17px;
 }
 
 .guru-history-card-info h4 {
     margin: 0 0 5px;
-    color: #26364a;
+    color: #2a211b;
     font-size: 14px;
 }
 
 .guru-history-card-info > p {
     margin: 0 0 9px;
-    color: #68788c;
+    color: #75665b;
     font-size: 12px;
 }
 
@@ -1217,7 +1216,7 @@
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    color: #8996a8;
+    color: #8a7a6e;
     font-size: 11px;
 }
 
@@ -1238,13 +1237,13 @@
 }
 
 .guru-history-stat strong {
-    color: #26364a;
+    color: #2a211b;
     font-size: 16px;
 }
 
 .guru-history-stat span {
     margin-top: 3px;
-    color: #8996a8;
+    color: #8a7a6e;
     font-size: 10px;
 }
 
@@ -1257,7 +1256,7 @@
 }
 
 .guru-history-stat.sakit strong {
-    color: #2878d8;
+    color: #7a4a2e;
 }
 
 .guru-history-stat.alpa strong {
@@ -1270,8 +1269,8 @@
     gap: 8px;
     padding: 10px 13px;
     flex-shrink: 0;
-    color: #2878d8;
-    background: #eef5ff;
+    color: #7a4a2e;
+    background: #f4ebe3;
     border-radius: 7px;
     text-decoration: none;
     font-size: 12px;
@@ -1279,7 +1278,7 @@
 }
 
 .guru-history-detail-btn:hover {
-    background: #dceaff;
+    background: #ecd9c8;
 }
 
 .guru-history-empty {
@@ -1289,19 +1288,19 @@
 
 .guru-history-empty-icon {
     margin-bottom: 15px;
-    color: #aab5c3;
+    color: #b5a79b;
     font-size: 38px;
 }
 
 .guru-history-empty h3 {
     margin: 0 0 8px;
-    color: #26364a;
+    color: #2a211b;
     font-size: 16px;
 }
 
 .guru-history-empty p {
     margin: 0 0 18px;
-    color: #8996a8;
+    color: #8a7a6e;
     font-size: 13px;
 }
 
@@ -1309,7 +1308,7 @@
     display: inline-block;
     padding: 10px 15px;
     color: #fff;
-    background: #2878d8;
+    background: #7a4a2e;
     border-radius: 7px;
     text-decoration: none;
     font-size: 12px;
@@ -1328,14 +1327,14 @@
     padding: 24px;
     margin-bottom: 20px;
     background: #fff;
-    border: 1px solid #e9edf3;
+    border: 1px solid #ece4dc;
     border-radius: 12px;
 }
 
 .guru-history-label {
     display: block;
     margin-bottom: 9px;
-    color: #8996a8;
+    color: #8a7a6e;
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1px;
@@ -1344,8 +1343,8 @@
 .guru-history-date {
     gap: 12px;
     padding: 12px 15px;
-    color: #2878d8;
-    background: #eef5ff;
+    color: #7a4a2e;
+    background: #f4ebe3;
     border-radius: 9px;
 }
 
@@ -1359,13 +1358,13 @@
 }
 
 .guru-history-date strong {
-    color: #26364a;
+    color: #2a211b;
     font-size: 13px;
 }
 
 .guru-history-date span {
     margin-top: 3px;
-    color: #8996a8;
+    color: #8a7a6e;
     font-size: 11px;
 }
 
@@ -1376,7 +1375,7 @@
     padding: 18px 22px;
     margin-bottom: 20px;
     background: #fff;
-    border: 1px solid #e9edf3;
+    border: 1px solid #ece4dc;
     border-radius: 12px;
 }
 
@@ -1387,12 +1386,12 @@
 
 .guru-history-detail-info span {
     margin-bottom: 6px;
-    color: #8996a8;
+    color: #8a7a6e;
     font-size: 11px;
 }
 
 .guru-history-detail-info strong {
-    color: #26364a;
+    color: #2a211b;
     font-size: 14px;
 }
 
@@ -1406,7 +1405,7 @@
 .guru-history-summary-box {
     padding: 18px;
     background: #fff;
-    border: 1px solid #e9edf3;
+    border: 1px solid #ece4dc;
     border-radius: 10px;
 }
 
@@ -1417,7 +1416,7 @@
 
 .guru-history-summary-box span {
     margin-bottom: 8px;
-    color: #8996a8;
+    color: #8a7a6e;
     font-size: 12px;
 }
 
@@ -1434,7 +1433,7 @@
 }
 
 .guru-history-summary-box.sakit strong {
-    color: #2878d8;
+    color: #7a4a2e;
 }
 
 .guru-history-summary-box.alpa strong {
@@ -1456,22 +1455,22 @@
 .guru-history-table td {
     padding: 15px 18px;
     text-align: left;
-    border-bottom: 1px solid #edf0f5;
+    border-bottom: 1px solid #f1eae3;
     font-size: 12px;
 }
 
 .guru-history-table th {
-    color: #68788c;
-    background: #f8fafd;
+    color: #75665b;
+    background: #faf6f2;
     font-weight: 600;
 }
 
 .guru-history-table td {
-    color: #526176;
+    color: #5e5047;
 }
 
 .guru-history-table td strong {
-    color: #26364a;
+    color: #2a211b;
 }
 
 .guru-status-badge {
@@ -1493,8 +1492,8 @@
 }
 
 .guru-status-badge.sakit {
-    color: #2166b2;
-    background: #eaf3ff;
+    color: #7a4a2e;
+    background: #f4ebe3;
 }
 
 .guru-status-badge.alpa {
@@ -1508,15 +1507,15 @@
     gap: 10px;
     padding: 15px 18px;
     margin-top: 18px;
-    color: #68788c;
-    background: #f8fafd;
-    border: 1px solid #e9edf3;
+    color: #75665b;
+    background: #faf6f2;
+    border: 1px solid #ece4dc;
     border-radius: 9px;
     font-size: 12px;
 }
 
 .guru-history-readonly-note i {
-    color: #8996a8;
+    color: #8a7a6e;
 }
 
 /* RESPONSIVE */
@@ -1575,14 +1574,14 @@
 ===================================== */
 
 .guru-rekap-intro {
-    background: linear-gradient(115deg, #198754, #35ad78);
+    background: linear-gradient(115deg, #7a4a2e, #a8764f);
 }
 
 /* FILTER */
 
 .guru-rekap-filter {
     background: #ffffff;
-    border: 1px solid #e9edf3;
+    border: 1px solid #ece4dc;
     border-radius: 11px;
     padding: 22px;
     margin-bottom: 27px;
@@ -1594,13 +1593,13 @@
 
 .guru-rekap-filter-heading h3 {
     font-size: 15px;
-    color: #26364a;
+    color: #2a211b;
     margin-bottom: 6px;
 }
 
 .guru-rekap-filter-heading p {
     font-size: 11px;
-    color: #8996a8;
+    color: #8a7a6e;
 }
 
 .guru-rekap-filter-form {
@@ -1619,7 +1618,7 @@
 .guru-rekap-filter-group label {
     font-size: 11px;
     font-weight: 600;
-    color: #526176;
+    color: #5e5047;
 }
 
 .guru-rekap-filter-group input,
@@ -1627,10 +1626,10 @@
     width: 100%;
     height: 43px;
     padding: 0 12px;
-    border: 1px solid #e2e8f0;
+    border: 1px solid #e3d9cf;
     border-radius: 7px;
     background: #ffffff;
-    color: #26364a;
+    color: #2a211b;
     font-family: inherit;
     font-size: 12px;
     outline: none;
@@ -1638,8 +1637,8 @@
 
 .guru-rekap-filter-group input:focus,
 .guru-rekap-filter-group select:focus {
-    border-color: #279866;
-    box-shadow: 0 0 0 3px rgba(39, 152, 102, .08);
+    border-color: #7a4a2e;
+    box-shadow: 0 0 0 3px rgba(122, 74, 46, .12);
 }
 
 .guru-rekap-filter-button {
@@ -1647,7 +1646,7 @@
     padding: 0 20px;
     border: none;
     border-radius: 7px;
-    background: #198754;
+    background: #7a4a2e;
     color: white;
     font-size: 11px;
     font-weight: 600;
@@ -1656,7 +1655,7 @@
 }
 
 .guru-rekap-filter-button:hover {
-    background: #146c43;
+    background: #5f3a23;
 }
 
 /* NAVIGASI PERIODE */
@@ -1668,12 +1667,12 @@
     gap: 15px;
     padding-top: 19px;
     margin-top: 20px;
-    border-top: 1px solid #edf0f5;
+    border-top: 1px solid #f1eae3;
 }
 
 .guru-rekap-period-info span {
     display: block;
-    color: #8996a8;
+    color: #8a7a6e;
     font-size: 9px;
     font-weight: bold;
     letter-spacing: .6px;
@@ -1681,7 +1680,7 @@
 }
 
 .guru-rekap-period-info strong {
-    color: #26364a;
+    color: #2a211b;
     font-size: 13px;
 }
 
@@ -1696,18 +1695,18 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    border: 1px solid #e2e8f0;
+    border: 1px solid #e3d9cf;
     border-radius: 7px;
-    color: #526176;
+    color: #5e5047;
     text-decoration: none;
     font-size: 17px;
     transition: .2s;
 }
 
 .guru-rekap-nav-btn:hover {
-    background: #eaf8f0;
-    border-color: #198754;
-    color: #198754;
+    background: #f4ebe3;
+    border-color: #7a4a2e;
+    color: #7a4a2e;
 }
 
 /* RINGKASAN STATISTIK */
@@ -1726,7 +1725,7 @@
 .guru-rekap-stat-card {
     min-width: 0;
     background: white;
-    border: 1px solid #e9edf3;
+    border: 1px solid #ece4dc;
     border-radius: 10px;
     padding: 17px;
 }
@@ -1739,7 +1738,7 @@
 }
 
 .guru-rekap-stat-top > span:last-child {
-    color: #8996a8;
+    color: #8a7a6e;
     font-size: 10px;
     font-weight: 600;
 }
@@ -1757,8 +1756,8 @@
 }
 
 .guru-rekap-stat-icon.blue {
-    background: #eaf3ff;
-    color: #2878d8;
+    background: #f4ebe3;
+    color: #7a4a2e;
 }
 
 .guru-rekap-stat-icon.green {
@@ -1772,8 +1771,8 @@
 }
 
 .guru-rekap-stat-icon.blue-light {
-    background: #e9f4ff;
-    color: #2878d8;
+    background: #f8eee2;
+    color: #a0693a;
 }
 
 .guru-rekap-stat-icon.red {
@@ -1784,21 +1783,21 @@
 .guru-rekap-stat-card > strong {
     display: block;
     font-size: 27px;
-    color: #26364a;
+    color: #2a211b;
     margin-bottom: 7px;
 }
 
 .guru-rekap-stat-card > small {
     display: block;
     font-size: 10px;
-    color: #8996a8;
+    color: #8a7a6e;
 }
 
 /* PERSENTASE KEHADIRAN */
 
 .guru-rekap-percentage-card {
     background: white;
-    border: 1px solid #e9edf3;
+    border: 1px solid #ece4dc;
     border-radius: 11px;
     padding: 23px;
     margin-bottom: 29px;
@@ -1813,7 +1812,7 @@
 }
 
 .guru-rekap-percentage-info span {
-    color: #198754;
+    color: #7a4a2e;
     font-size: 9px;
     font-weight: bold;
     letter-spacing: .7px;
@@ -1821,31 +1820,31 @@
 
 .guru-rekap-percentage-info h3 {
     font-size: 15px;
-    color: #26364a;
+    color: #2a211b;
     margin: 8px 0;
 }
 
 .guru-rekap-percentage-info p {
-    color: #8996a8;
+    color: #8a7a6e;
     font-size: 11px;
 }
 
 .guru-rekap-percentage-info > strong {
-    color: #198754;
+    color: #7a4a2e;
     font-size: 32px;
     white-space: nowrap;
 }
 
 .guru-rekap-progress {
     height: 9px;
-    background: #edf1f5;
+    background: #f1eae3;
     border-radius: 20px;
     overflow: hidden;
 }
 
 .guru-rekap-progress-bar {
     height: 100%;
-    background: linear-gradient(90deg, #198754, #43bf83);
+    background: linear-gradient(90deg, #7a4a2e, #a8764f);
     border-radius: 20px;
     transition: width .3s;
 }
@@ -1855,7 +1854,7 @@
     justify-content: space-between;
     gap: 12px;
     margin-top: 12px;
-    color: #8996a8;
+    color: #8a7a6e;
     font-size: 10px;
 }
 
@@ -1886,8 +1885,8 @@
 .guru-rekap-class-badge {
     display: inline-block;
     padding: 6px 10px;
-    background: #eaf8f0;
-    color: #198754;
+    background: #f4ebe3;
+    color: #7a4a2e;
     border-radius: 6px;
     font-size: 10px;
     font-weight: 600;
@@ -1908,7 +1907,7 @@
 }
 
 .guru-rekap-number.sakit {
-    color: #2878d8;
+    color: #7a4a2e;
 }
 
 .guru-rekap-number.alpa {
@@ -1921,7 +1920,7 @@
 
 .guru-rekap-table-percentage strong {
     display: block;
-    color: #26364a;
+    color: #2a211b;
     font-size: 11px;
     margin-bottom: 7px;
 }
@@ -1929,19 +1928,19 @@
 .guru-rekap-mini-progress {
     height: 5px;
     width: 100%;
-    background: #edf1f5;
+    background: #f1eae3;
     border-radius: 10px;
     overflow: hidden;
 }
 
 .guru-rekap-mini-progress div {
     height: 100%;
-    background: #279866;
+    background: #7a4a2e;
     border-radius: 10px;
 }
 
 .guru-rekap-no-data {
-    color: #a0a9b6;
+    color: #b5a79b;
     font-size: 10px;
     white-space: nowrap;
 }
@@ -1953,7 +1952,7 @@
     justify-content: space-between;
     gap: 15px;
     padding: 15px 0;
-    color: #8996a8;
+    color: #8a7a6e;
     font-size: 10px;
 }
 
@@ -2019,7 +2018,7 @@
     gap: 24px;
     padding: 30px;
     background: #ffffff;
-    border: 1px solid #e5eee8;
+    border: 1px solid #ece4dc;
     border-radius: 16px;
     margin-bottom: 30px;
 }
@@ -2031,8 +2030,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #e5f5eb;
-    color: #16834a;
+    background: #f4ebe3;
+    color: #7a4a2e;
     border-radius: 50%;
     font-size: 36px;
     font-weight: 700;
@@ -2046,18 +2045,18 @@
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 1px;
-    color: #16834a;
+    color: #7a4a2e;
 }
 
 .profile-welcome-info h1 {
     margin: 7px 0;
     font-size: 25px;
-    color: #1e293b;
+    color: #2a211b;
 }
 
 .profile-welcome-info p {
     margin: 0;
-    color: #64748b;
+    color: #75665b;
     font-size: 14px;
 }
 
@@ -2085,8 +2084,8 @@
 }
 
 .profile-status-badge.inactive {
-    background: #f1f5f9;
-    color: #64748b;
+    background: #f1eae3;
+    color: #75665b;
 }
 
 /* PROFILE CARD */
@@ -2097,7 +2096,7 @@
 
 .profile-card {
     background: #ffffff;
-    border: 1px solid #e5eee8;
+    border: 1px solid #ece4dc;
     border-radius: 14px;
     padding: 25px;
     margin-bottom: 25px;
@@ -2108,7 +2107,7 @@
     align-items: center;
     gap: 14px;
     padding-bottom: 22px;
-    border-bottom: 1px solid #edf1ee;
+    border-bottom: 1px solid #f1eae3;
 }
 
 .profile-card-icon {
@@ -2118,26 +2117,26 @@
     align-items: center;
     justify-content: center;
     border-radius: 12px;
-    background: #e5f5eb;
-    color: #16834a;
+    background: #f4ebe3;
+    color: #7a4a2e;
     font-size: 23px;
 }
 
 .profile-card-icon.account {
-    background: #eff6ff;
-    color: #2563eb;
+    background: #f8eee2;
+    color: #a0693a;
 }
 
 .profile-card-header h3 {
     margin: 0 0 5px;
     font-size: 16px;
-    color: #1e293b;
+    color: #2a211b;
 }
 
 .profile-card-header p {
     margin: 0;
     font-size: 13px;
-    color: #64748b;
+    color: #75665b;
 }
 
 /* PROFILE INFORMATION */
@@ -2153,17 +2152,17 @@
     flex-direction: column;
     gap: 9px;
     padding: 21px 0;
-    border-bottom: 1px solid #edf1ee;
+    border-bottom: 1px solid #f1eae3;
 }
 
 .profile-field span {
     font-size: 13px;
-    color: #64748b;
+    color: #75665b;
 }
 
 .profile-field strong {
     font-size: 15px;
-    color: #1e293b;
+    color: #2a211b;
     font-weight: 600;
 }
 
@@ -2175,20 +2174,20 @@
     gap: 12px;
     padding: 15px;
     margin-top: 22px;
-    background: #f0fdf4;
-    border: 1px solid #dcfce7;
+    background: #faf5f0;
+    border: 1px solid #ecd9c8;
     border-radius: 10px;
 }
 
 .security-icon {
-    color: #16834a;
+    color: #7a4a2e;
     font-size: 19px;
     font-weight: 700;
 }
 
 .profile-security-note p {
     margin: 0;
-    color: #476453;
+    color: #6b5646;
     font-size: 13px;
     line-height: 1.7;
 }

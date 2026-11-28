@@ -1,4 +1,3 @@
-
 .kelas-page {
     padding: 25px;
 }
@@ -13,18 +12,18 @@
 
 .page-heading h1 {
     font-size: 25px;
-    color: #17243a;
+    color: #2a211b;
     margin-bottom: 6px;
 }
 
 .page-heading p {
-    color: #8491a5;
+    color: #8a7a6e;
     font-size: 14px;
 }
 
 .btn-primary {
     border: none;
-    background: #2878f0;
+    background: #7a4a2e;
     color: white;
     padding: 11px 18px;
     border-radius: 8px;
@@ -33,7 +32,7 @@
 }
 
 .btn-primary:hover {
-    background: #1764d5;
+    background: #5f3a23;
 }
 
 .kelas-summary {
@@ -45,25 +44,25 @@
 
 .summary-card {
     background: white;
-    border: 1px solid #e5eaf1;
+    border: 1px solid #ece4dc;
     border-radius: 12px;
     padding: 20px;
 }
 
 .summary-card span {
-    color: #8491a5;
+    color: #8a7a6e;
     font-size: 13px;
 }
 
 .summary-card h2 {
-    color: #17243a;
+    color: #2a211b;
     font-size: 27px;
     margin-top: 10px;
 }
 
 .table-card {
     background: white;
-    border: 1px solid #e5eaf1;
+    border: 1px solid #ece4dc;
     border-radius: 12px;
     padding: 20px;
 }
@@ -76,11 +75,11 @@
 }
 
 .table-heading h3 {
-    color: #17243a;
+    color: #2a211b;
 }
 
 .table-heading span {
-    color: #8491a5;
+    color: #8a7a6e;
     font-size: 13px;
 }
 
@@ -98,20 +97,20 @@
 .table-responsive th,
 .table-responsive td {
     padding: 14px 12px;
-    border-bottom: 1px solid #e5eaf1;
+    border-bottom: 1px solid #ece4dc;
     text-align: left;
     font-size: 13px;
     white-space: nowrap;
 }
 
 .table-responsive th {
-    color: #8491a5;
-    background: #f7f9fc;
+    color: #8a7a6e;
+    background: #faf6f2;
     font-weight: 600;
 }
 
 .table-responsive td {
-    color: #35445b;
+    color: #4a3d33;
 }
 
 .jurusan {
@@ -123,13 +122,13 @@
 }
 
 .jurusan.ipa {
-    background: #eaf2ff;
-    color: #2878f0;
+    background: #f4ebe3;
+    color: #7a4a2e;
 }
 
 .jurusan.ips {
-    background: #f2eaff;
-    color: #8052c7;
+    background: #f8eee2;
+    color: #a0693a;
 }
 
 .action-buttons {
@@ -152,8 +151,8 @@
 }
 
 .btn-edit {
-    background: #eaf2ff;
-    color: #2878f0;
+    background: #f4ebe3;
+    color: #7a4a2e;
 }
 
 .btn-delete {
@@ -164,7 +163,7 @@
 .empty-data {
     text-align: center !important;
     padding: 35px !important;
-    color: #8491a5 !important;
+    color: #8a7a6e !important;
 }
 
 .modal {
@@ -172,7 +171,7 @@
     position: fixed;
     inset: 0;
     z-index: 1000;
-    background: rgba(15, 25, 40, 0.5);
+    background: rgba(42, 28, 20, 0.5);
     align-items: center;
     justify-content: center;
     padding: 20px;
@@ -199,7 +198,7 @@
 
 .modal-heading h2 {
     font-size: 20px;
-    color: #17243a;
+    color: #2a211b;
 }
 
 .modal-heading button {
@@ -207,7 +206,7 @@
     border: none;
     font-size: 27px;
     cursor: pointer;
-    color: #8491a5;
+    color: #8a7a6e;
 }
 
 .modal-content form {
@@ -219,14 +218,14 @@
 .modal-content label {
     font-size: 13px;
     font-weight: 600;
-    color: #35445b;
+    color: #4a3d33;
     margin-top: 5px;
 }
 
 .modal-content select {
     width: 100%;
     padding: 11px 12px;
-    border: 1px solid #dce3ed;
+    border: 1px solid #e3d9cf;
     border-radius: 7px;
     outline: none;
     font-size: 14px;
@@ -234,7 +233,7 @@
 }
 
 .modal-content select:focus {
-    border-color: #2878f0;
+    border-color: #7a4a2e;
 }
 
 .full-button {

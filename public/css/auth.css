@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -7,7 +6,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #f1f6fc;
+    background: #f8f5f2;
     min-height: 100vh;
 }
 
@@ -25,7 +24,7 @@ body {
     max-width: 420px;
     padding: 40px;
     border-radius: 16px;
-    box-shadow: 0 10px 35px rgba(30, 70, 120, 0.10);
+    box-shadow: 0 10px 35px rgba(60, 38, 22, 0.10);
 }
 
 .logo {
@@ -34,13 +33,13 @@ body {
 }
 
 .logo h1 {
-    color: #2878d8;
+    color: #7a4a2e;
     font-size: 32px;
     letter-spacing: 2px;
 }
 
 .logo p {
-    color: #8996a8;
+    color: #8a7a6e;
     margin-top: 7px;
     font-size: 13px;
 }
@@ -50,13 +49,13 @@ body {
 }
 
 .login-heading h2 {
-    color: #26364a;
+    color: #2a211b;
     font-size: 23px;
     margin-bottom: 8px;
 }
 
 .login-heading p {
-    color: #8996a8;
+    color: #8a7a6e;
     font-size: 13px;
 }
 
@@ -66,7 +65,7 @@ body {
 
 .form-group label {
     display: block;
-    color: #34445a;
+    color: #4a3d33;
     font-size: 13px;
     font-weight: 600;
     margin-bottom: 9px;
@@ -75,21 +74,21 @@ body {
 .form-group input {
     width: 100%;
     padding: 13px 14px;
-    border: 1px solid #dce4ee;
+    border: 1px solid #e3d9cf;
     border-radius: 8px;
     outline: none;
     font-size: 14px;
 }
 
 .form-group input:focus {
-    border-color: #2878d8;
-    box-shadow: 0 0 0 3px rgba(40, 120, 216, 0.10);
+    border-color: #7a4a2e;
+    box-shadow: 0 0 0 3px rgba(122, 74, 46, 0.12);
 }
 
 button {
     width: 100%;
     padding: 14px;
-    background: #2878d8;
+    background: #7a4a2e;
     border: none;
     border-radius: 8px;
     color: white;
@@ -99,7 +98,7 @@ button {
 }
 
 button:hover {
-    background: #1765bd;
+    background: #5f3a23;
 }
 
 .alert-error {
@@ -115,7 +114,7 @@ button:hover {
 .login-footer {
     text-align: center;
     margin-top: 30px;
-    color: #8996a8;
+    color: #8a7a6e;
     font-size: 12px;
 }
 
